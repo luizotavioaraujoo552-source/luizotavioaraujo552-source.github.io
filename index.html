@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>skate 3 e suas curiosidades</title>
+    
+  <style>
+
+                    .game {
+            width: 600px;
+            height: 200px;
+            border: 2px solid black;
+            margin: 50px auto;
+            position: relative;
+            overflow: hidden;
+            background: white;
+            }
+
+            .dino {
+            width: 40px;
+            height: 40px;
+            background: brown;
+            position: absolute;
+            bottom: 0;
+            left: 50px;
+            }
+            
+
+            .jump {
+            animation: jump 0.5s;
+            }
+
+            @keyframes jump {
+            0% { bottom: 0; }
+            50% { bottom: 100px; }
+            100% { bottom: 0; }
+            }
+
+            .cactus {
+            width: 20px;
+            height: 40px;
+            background: green;
+            position: absolute;
+            bottom: 0;
+            left: 600px;
+            animation: move 1.7s infinite linear;
+            }
+
+            @keyframes move {
+            0% { left: 600px; }
+            100% { left: -20px; }
+            }
+        body {
+            font-size: 30px;
+            background-image: url('https://notadogame.com/uploads/game/screenshot/640x360/5c09c81465a9c.jpg'); /* Caminho da imagem */
+            background-size: cover;             /* Cobre toda a tela */
+            background-repeat: no-repeat;       /* Não repete */
+            background-position: center;        /* Centraliza a imagem */
+          
+        }
+body::before {
+                content: "";
+                position: fixed;   /* fixa na tela toda */
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(255, 255, 255, 0.4); /* camada branca com 40% de opacidade */
+                z-index: -1; /* fica atrás do conteúdo */
+            }
+            
+    </style>
+  
+   
+    <script>
+      
+  document.addEventListener('DOMContentLoaded', () => {
+    const dino = document.querySelector('.dino');
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowUp') {
+        e.preventDefault(); // impede a página de rolar
+
+        if (!dino.classList.contains('jump')) {
+          dino.classList.add('jump');
+
+          setTimeout(() => {
+            dino.classList.remove('jump');
+          }, 500);
+        }
+      }
+    });
+  });
+</script>
+</head>
+
+<body>
+  <h1> skate 3</h1>
+<p>
+    Skate 3 é um jogo de skate que oferece um estilo realista, com controles precisos e grande liberdade para explorar a cidade de Port Carverton, criando manobras e linhas únicas.
+</p>
+    <img src="https://a-static.mlcdn.com.br/420x420/skate-3-para-xbox-360-ea-games/magazineluiza/223368000/466887e17144bfa1d4ddc4ed6f62a2f9.jpg" alt="">
+    <img width="400" height="400" src="https://img.redbull.com/images/c_crop,x_524,y_0,h_1332,w_800/c_fill,w_450,h_600/q_auto,f_auto/redbullcom/2015/03/11/1331710702049_2/kelvin-hoefler-switch-heeflip">
+    
+    <div class="game">
+  <div class="dino">
+
+  </div>
+  <div class="cactus"></div>
+</div>
+<p>
+   Skate 3 é um jogo de skate desenvolvido pela EA Black Box e lançado pela Electronic Arts. O jogo é conhecido por seu estilo realista, controles precisos e grande liberdade para o jogador explorar a cidade fictícia de Port Carverton. Diferente de outros jogos do gênero, Skate 3 incentiva a criatividade, permitindo que o jogador crie suas próprias manobras e linhas, tornando cada sessão única.
+
+No jogo, o jogador pode andar livremente pela cidade, participar de desafios, competir em eventos e formar sua própria equipe de skate. Um dos destaques de Skate 3 é o sistema de quedas realistas, que tornam os erros tão divertidos quanto os acertos. Além disso, o modo online permite compartilhar vídeos, fotos e competir com outros jogadores ao redor do mundo.
+
+
+Com uma trilha sonora marcante e uma jogabilidade fluida, Skate 3 se tornou um dos jogos de skate mais amados de todos os tempos, sendo lembrado até hoje pela comunidade gamer 
+  </p>
+
+<nav>
+  <ul class="menu">
+    <li>
+      <a href="https://share.google/dqPCW0VLBbQEtzz4a" target="_blank">
+        Menu
+      </a>
+    </li>
+
+    <li>
+      <a href="https://share.google/JCoyjFFOyFVoKndwc" target="_blank">
+        Sobre
+      </a>
+    </li>
+
+    <li>
+      <a href="https://cdn-0001.qstv.on.epicgames.com/HGPIKWSygZLomgOXxf/image/landscape_comp.jpeg" target="_blank">
+        Projetos
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.wowgames.com.br/produto/skate-3-xbox-one-series-xs-midia-digital/?srsltid=AfmBOooT8Ek8gHKHmrVXRYLm7O12VejnNh8mjHZ-0tzb_wS7MkesrT4wkfE" target="_blank">
+        Contato
+      </a>
+    </li>
+  </ul>
+</nav>
+
+</body>
+</html>
